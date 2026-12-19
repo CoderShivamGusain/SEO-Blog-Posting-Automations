@@ -1,0 +1,47 @@
+# --- Secrets & credentials (never commit) ---
+.env
+.env.*
+!.env.example
+credentials/*
+!credentials/.gitkeep
+*.pem
+*.key
+*.session
+*.cookies
+*.auth.json
+
+# --- Browser sessions (contain live logins) ---
+substack_auth/
+playwright/.auth/
+
+# --- Runtime data (client registry, publish state, usage counters) ---
+data/*
+!data/.gitkeep
+
+# --- Logs ---
+logs/*
+!logs/.gitkeep
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# --- Internal working documents ---
+*.docx
+*.doc
+*.pdf
+
+# --- Editors & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
